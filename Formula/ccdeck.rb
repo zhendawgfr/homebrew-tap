@@ -1,25 +1,25 @@
 class Ccdeck < Formula
   desc "Keyboard-driven TUI cockpit for Claude Code sessions"
   homepage "https://github.com/zhendawgfr/ccdeck"
-  version "0.1.1"
+  version "0.1.2"
   if OS.mac?
     if Hardware::CPU.arm?
-      url "https://github.com/zhendawgfr/ccdeck/releases/download/v0.1.1/ccdeck-aarch64-apple-darwin.tar.xz"
-      sha256 "35126f257e60d8cee3a7f8b3dda71aa4c3704f85d8b7c34abafecd2bdf128e6d"
+      url "https://github.com/zhendawgfr/ccdeck/releases/download/v0.1.2/ccdeck-aarch64-apple-darwin.tar.xz"
+      sha256 "e4763a34274ecee4483bd3d52e7512cfb3ae4435558d063fede05856141b4f86"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/zhendawgfr/ccdeck/releases/download/v0.1.1/ccdeck-x86_64-apple-darwin.tar.xz"
-      sha256 "8a029cb114af5a646941b245ea5a7de966913f5ef7cddc4a11de4b1ba12f55c2"
+      url "https://github.com/zhendawgfr/ccdeck/releases/download/v0.1.2/ccdeck-x86_64-apple-darwin.tar.xz"
+      sha256 "683269553c3cbfd80e4471788056335485a2a2def6567f7cf29c02da1a1f48dd"
     end
   end
   if OS.linux?
     if Hardware::CPU.arm?
-      url "https://github.com/zhendawgfr/ccdeck/releases/download/v0.1.1/ccdeck-aarch64-unknown-linux-gnu.tar.xz"
-      sha256 "9d564127fd42b5cc274ef6bfdd12387fcd487b556c611847036b64ba3aca2b42"
+      url "https://github.com/zhendawgfr/ccdeck/releases/download/v0.1.2/ccdeck-aarch64-unknown-linux-gnu.tar.xz"
+      sha256 "ad550b28e7cf6cd09c5beabca02869aca12fb2929c86b0564195ba0d02e14a1d"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/zhendawgfr/ccdeck/releases/download/v0.1.1/ccdeck-x86_64-unknown-linux-gnu.tar.xz"
-      sha256 "40b4c3c23c43a5e4af9e7f22fdf02bf11ce2079dba026b3cc97977c5fcd937da"
+      url "https://github.com/zhendawgfr/ccdeck/releases/download/v0.1.2/ccdeck-x86_64-unknown-linux-gnu.tar.xz"
+      sha256 "1719dd8987b15098ad52175e44f04eaacbb06a7193fc2c16d23a1e3e92a1eb9f"
     end
   end
   license "MIT"
